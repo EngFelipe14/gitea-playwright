@@ -128,7 +128,7 @@ TAR_EXCLUDES := .git data indexers queues log node_modules $(EXECUTABLE) $(DIST)
 
 GO_DIRS := build cmd modelmigration models modules routers services tests tools
 
-ESLINT_FILES := web_src/js tools *.ts tests/e2e
+ESLINT_FILES := web_src/js tools *.ts tests/e2e tests/my-e2e
 STYLELINT_FILES := web_src/css web_src/js/components/*.vue
 EDITORCONFIG_FILES := templates .github/workflows options/locale/locale_en-US.json
 
